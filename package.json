@@ -1,0 +1,28 @@
+{
+  "name": "com.gamelogr.plugin",
+  "version": "0.2.0",
+  "displayName": "GameLogr",
+  "description": "Track Unity project activity and generate content automatically.",
+  "unity": "2021.3",
+  "author": {
+    "name": "GameLogr",
+    "email": "support@gamelogr.com",
+    "url": "https://gamelogr.com"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "devlog",
+    "tracking",
+    "content",
+    "development",
+    "productivity",
+    "ai"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idanklausner/gamelogr-unity.git"
+  },
+  "changelogUrl": "https://github.com/idanklausner/gamelogr-unity/blob/main/CHANGELOG.md",
+  "documentationUrl": "https://github.com/idanklausner/gamelogr-unity/blob/main/Documentation~/installation-guide.md",
+  "type": "tool"
+}

@@ -1,0 +1,45 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# IDE and editor files
+.idea/
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.unityproj
+
+# Unity generated
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Unity meta files in repo root (keep .meta files inside Editor/, Runtime/, Tests/)
+/*.meta
+
+# Compiled output
+*.dll
+*.pdb
+*.mdb
+
+# NuGet
+packages/
+
+# Build artifacts
+[Bb]in/
+[Oo]bj/
